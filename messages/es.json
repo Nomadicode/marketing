@@ -442,7 +442,7 @@
         "heading": "Cómo compartimos información",
         "body": [
           "No vendemos la información enviada mediante el formulario de contacto. Compartimos información solo cuando es necesario para operar el sitio, responderte, cumplir con la ley, proteger derechos y seguridad o completar una transacción comercial como una fusión o venta de activos.",
-          "Nuestros proveedores de servicios pueden incluir Supabase para almacenar mensajes de contacto, Brevo para enviar notificaciones por correo, Google Analytics cuando esté habilitado y proveedores de alojamiento o infraestructura. Pueden procesar información solo según sea necesario para prestarnos sus servicios y bajo sus términos y salvaguardas aplicables."
+          "Nuestros proveedores de servicios pueden incluir Brevo para enviar notificaciones por correo, Google Analytics cuando esté habilitado y proveedores de alojamiento o infraestructura. Pueden procesar información solo según sea necesario para prestarnos sus servicios y bajo sus términos y salvaguardas aplicables."
         ]
       },
       {

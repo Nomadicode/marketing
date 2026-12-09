@@ -13,3 +13,6 @@ export type CaseStudy = {
   imageUrl: string | null;
   projectUrl: string | null;
 };
+
+// The parts of a case study written in each language.
+export type CaseStudyText = Omit<CaseStudy, 'slug' | 'imageUrl' | 'projectUrl'>;

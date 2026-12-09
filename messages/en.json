@@ -442,7 +442,7 @@
         "heading": "How we share information",
         "body": [
           "We do not sell contact form information. We share information only as needed to operate the site, respond to you, comply with law, protect rights and safety, or complete a business transaction such as a merger or asset sale.",
-          "Our service providers may include Supabase for contact message storage, Brevo for contact notification email, Google Analytics when enabled, and hosting or infrastructure providers. They may process information only as needed to provide their services to us and under their applicable terms and safeguards."
+          "Our service providers may include Brevo for contact notification email, Google Analytics when enabled, and hosting or infrastructure providers. They may process information only as needed to provide their services to us and under their applicable terms and safeguards."
         ]
       },
       {

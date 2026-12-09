@@ -12,14 +12,12 @@ import { StatementBlock } from '@/app/components/sections/statement-block';
 import { CtaBanner } from '@/app/components/sections/cta-banner';
 import { pageMetadata } from '@/app/lib/metadata';
 import { getMessages } from '@/app/lib/messages';
-import { getPublishedCaseStudies } from '@/app/services/catalog.service';
+import { getCaseStudies } from '@/app/data/case-studies';
 import { isLocale, localizedPath, locales, type Locale } from '@/app/lib/site';
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
-
-export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -47,7 +45,6 @@ export default async function HomePage({
   const locale: Locale = requestedLocale;
   const m = getMessages(locale);
   const h = m.home;
-  const caseStudies = await getPublishedCaseStudies();
 
   return (
     <>
@@ -95,7 +92,7 @@ export default async function HomePage({
         <CaseStudiesPreview
           heading={h.caseStudiesHeading}
           description={h.caseStudiesDescription}
-          caseStudies={caseStudies}
+          caseStudies={getCaseStudies(locale)}
           linkLabel={h.caseStudiesLinkLabel}
           linkHref={localizedPath(locale, 'work')}
         />

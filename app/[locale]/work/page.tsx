@@ -7,7 +7,7 @@ import { CaseStudyDetail } from '@/app/components/sections/case-study-detail';
 import { CtaBanner } from '@/app/components/sections/cta-banner';
 import { pageMetadata } from '@/app/lib/metadata';
 import { getMessages } from '@/app/lib/messages';
-import { getPublishedCaseStudies } from '@/app/services/catalog.service';
+import { getCaseStudies } from '@/app/data/case-studies';
 import { isLocale, localizedPath, locales, type Locale } from '@/app/lib/site';
 
 export function generateStaticParams() {
@@ -30,8 +30,6 @@ export async function generateMetadata({
   );
 }
 
-export const revalidate = 300;
-
 export default async function WorkPage({
   params,
 }: {
@@ -42,7 +40,6 @@ export default async function WorkPage({
   const locale: Locale = requestedLocale;
   const m = getMessages(locale);
   const w = m.work;
-  const caseStudies = await getPublishedCaseStudies();
 
   return (
     <>
@@ -54,7 +51,10 @@ export default async function WorkPage({
           annotation={w.annotation}
         />
 
-        <CaseStudyDetail caseStudies={caseStudies} labels={w.caseStudyLabels} />
+        <CaseStudyDetail
+          caseStudies={getCaseStudies(locale)}
+          labels={w.caseStudyLabels}
+        />
 
         <CtaBanner
           heading={w.ctaHeading}
