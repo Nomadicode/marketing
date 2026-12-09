@@ -1,3 +1,6 @@
+// Kept as middleware.ts (deprecated in Next 16) instead of proxy.ts: proxy runs
+// on the Node.js runtime, which OpenNext for Cloudflare supports only
+// experimentally, while middleware runs on the fully supported edge runtime.
 import { NextRequest, NextResponse } from 'next/server';
 
 const supportedLocales = ['en', 'es'];

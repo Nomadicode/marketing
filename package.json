@@ -20,7 +20,7 @@
     "class-variance-authority": "^0.7.1",
     "cn": "^0.3.0",
     "lucide-react": "^0.477.0",
-    "next": "^15.5.26",
+    "next": "^16.5.1",
     "posthog-js": "^1.438.7",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
@@ -29,8 +29,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^8.57.0",
-    "@next/eslint-plugin-next": "^15.5.26",
-    "@opennextjs/cloudflare": "^1.20.6",
+    "@next/eslint-plugin-next": "^16.5.1",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@types/node": "^20.14.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
@@ -41,6 +41,6 @@
     "tailwindcss": "^3.4.1",
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.3.0",
-    "wrangler": "^4.141.0"
+    "wrangler": "^4.172.1"
   }
 }
